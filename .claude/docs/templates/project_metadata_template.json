@@ -1,0 +1,30 @@
+{
+  "project_name": "",
+  "created_date": "",
+  "type": "",
+  "genre": "",
+  "target_audience": "",
+  "total_episodes": 0,
+  "duration_per_episode": 0,
+  "style": {
+    "visual_style": "",
+    "color_palette": "",
+    "art_direction": ""
+  },
+  "characters": [
+    {
+      "name": "",
+      "card_file": "",
+      "reference_images": []
+    }
+  ],
+  "progress": {
+    "script": 0,
+    "character_design": 0,
+    "storyboard": 0,
+    "video_generation": 0,
+    "post_production": 0
+  },
+  "liblib_project_id": "",
+  "notes": ""
+}

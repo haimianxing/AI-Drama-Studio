@@ -1,0 +1,46 @@
+{
+  "contextManagement": {
+    "contextCleanupStrategy": "auto",
+    "maxContextTokens": 180000,
+    "minRelevantTokens": 20000
+  },
+  "hooks": {
+    "preToolUse": [
+      ".claude/hooks/validate_commit.sh",
+      ".claude/hooks/validate_push.sh"
+    ],
+    "postToolUse": [
+      ".claude/hooks/validate_assets.sh",
+      ".claude/hooks/notify.sh"
+    ],
+    "sessionStart": [
+      ".claude/hooks/session_start.sh"
+    ],
+    "sessionEnd": [
+      ".claude/hooks/session_end.sh"
+    ],
+    "preCompact": [
+      ".claude/hooks/pre_compact.sh"
+    ],
+    "postCompact": [
+      ".claude/hooks/post_compact.sh"
+    ]
+  },
+  "permissions": {
+    "autoAllowed": [
+      "git status",
+      "git diff",
+      "git log",
+      "git show",
+      "git branch",
+      "git ls-files",
+      "ls",
+      "pwd"
+    ]
+  },
+  "skills": {
+    "skillPaths": [
+      ".claude/skills/*"
+    ]
+  }
+}
