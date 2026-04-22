@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR-USERNAME/AI-Drama-Studio/stargazers"><img src="https://img.shields.io/github/stars/YOUR-USERNAME/AI-Drama-Studio?style=social" alt="GitHub Stars"></a>
-  <a href="https://github.com/YOUR-USERNAME/AI-Drama-Studio/network/members"><img src="https://img.shields.io/github/forks/YOUR-USERNAME/AI-Drama-Studio?style=social" alt="GitHub Forks"></a>
+  <a href="https://github.com/haimianxing/AI-Drama-Studio/stargazers"><img src="https://img.shields.io/github/stars/haimianxing/AI-Drama-Studio?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/haimianxing/AI-Drama-Studio/network/members"><img src="https://img.shields.io/github/forks/haimianxing/AI-Drama-Studio?style=social" alt="GitHub Forks"></a>
 </p>
 
 ---
@@ -43,14 +43,13 @@
 
 ### 🎥 演示视频
 
-<details>
-<summary>📺 点击观看 AI 短剧生成演示 (7.8MB)</summary>
+<a href="https://github.com/haimianxing/AI-Drama-Studio/releases/tag/v1.0.0-demo">
+  <img src="https://img.shields.io/badge/📺-观看演示视频-brightgreen?style=for-the-badge" alt="观看演示视频">
+</a>
 
-[`assets/showcase/ai_drama_demo.mp4`](assets/showcase/ai_drama_demo.mp4)
+**[🎬 点击下载/观看 AI 短剧生成演示 (7.8MB)](https://github.com/haimianxing/AI-Drama-Studio/releases/tag/v1.0.0-demo)**
 
 *使用 Claude Code + liblib.tv API 自动生成的短剧片段*
-
-</details>
 
 ---
 
@@ -157,7 +156,7 @@
 
 ```bash
 # 1. 克隆项目
-git clone https://github.com/YOUR-USERNAME/AI-Drama-Studio.git my-drama
+git clone https://github.com/haimianxing/AI-Drama-Studio.git my-drama
 cd my-drama
 
 # 2. 配置 liblib skill
