@@ -1,222 +1,252 @@
 <p align="center">
-  <h1 align="center">AI Drama Studio</h1>
+  <h1 align="center">🎬 AI Drama Studio</h1>
   <p align="center">
-    基于 Claude Code 的 AI 短剧制作工作室
+    <b>AI 短剧自动化制作工作室</b> — 从剧本到成片，一键生成
     <br />
-    完整的短剧制作工作流：从剧本到成片
+    <sub>15 个专业 AI 代理 × 25 个斜杠命令 × liblib.tv API</sub>
   </p>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
-  <a href=".claude/agents"><img src="https://img.shields.io/badge/agents-15-blueviolet" alt="15 Agents"></a>
-  <a href=".claude/skills"><img src="https://img.shields.io/badge/skills-25-green" alt="25 Skills"></a>
-  <a href=".claude/hooks"><img src="https://img.shields.io/badge/hooks-8-orange" alt="8 Hooks"></a>
-  <a href="https://docs.anthropic.com/en/docs/claude-code"><img src="https://img.shields.io/badge/built%20for-Claude%20Code-f5f5f5?logo=anthropic" alt="Built for Claude Code"></a>
+  <a href="#-成功案例"><img src="https://img.shields.io/badge/demo-视频-success?style=for-the-badge" alt="Demo"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square" alt="MIT License"></a>
+  <a href=".claude/agents"><img src="https://img.shields.io/badge/agents-15-blueviolet?style=flat-square" alt="15 Agents"></a>
+  <a href=".claude/skills"><img src="https://img.shields.io/badge/skills-25-green?style=flat-square" alt="25 Skills"></a>
+  <a href="https://docs.anthropic.com/en/docs/claude-code"><img src="https://img.shields.io/badge/built%20with-Claude%20Code-f5f5f5?logo=anthropic&style=flat-square" alt="Built for Claude Code"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YOUR-USERNAME/AI-Drama-Studio/stargazers"><img src="https://img.shields.io/github/stars/YOUR-USERNAME/AI-Drama-Studio?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/YOUR-USERNAME/AI-Drama-Studio/network/members"><img src="https://img.shields.io/github/forks/YOUR-USERNAME/AI-Drama-Studio?style=social" alt="GitHub Forks"></a>
 </p>
 
 ---
 
-## 为什么创建这个项目
-
-使用 AI 制作短剧很强大，但单个聊天会话缺乏结构：
-- 没有人阻止你跳过角色设计直接生成
-- 没有人检查剧本质量
-- 没有人确保风格一致性
-- 没有统一的文件组织
-
-**AI Drama Studio** 通过给你一个完整的 AI 工作室团队来解决这些问题。你不是只有一个通用助手，而是得到 15 个专业化的 AI 代理，每个负责短剧制作的一个环节。
+> **⭐ 如果这个项目对你有帮助，请给一个 Star！你的支持是我们持续更新的动力！**
 
 ---
 
-## 包含内容
+## ✨ 成功案例
 
-| 类别 | 数量 | 描述 |
-|------|------|------|
-| **代理** | 15 | 专业化子代理，覆盖编剧、导演、美术、剪辑、音效、制作等 |
-| **技能** | 25 | 斜杠命令，覆盖每个工作流阶段 (`/start`, `/script`, `/character`, `/storyboard`, `/generate`, `/edit`, `/export` 等) |
-| **钩子** | 8 | 提交、推送、资源更改时的自动验证 |
-| **规则** | 6 | 路径范围的编码/内容标准 |
-| **模板** | 15 | 剧本、角色卡、分镜、项目规划等文档模板 |
+### 🎞️ 生成效果展示
 
-## 工作室架构
+<table>
+  <tr>
+    <td><img src="assets/showcase/scene_showcase_1.jpg" width="400" alt="AI生成场景1"></td>
+    <td><img src="assets/showcase/scene_showcase_2.jpg" width="400" alt="AI生成场景2"></td>
+  </tr>
+  <tr>
+    <td align="center">场景生成效果 #1</td>
+    <td align="center">场景生成效果 #2</td>
+  </tr>
+</table>
 
-代理按三个层级组织，匹配真实工作室运作：
+### 🎥 演示视频
+
+<details>
+<summary>📺 点击观看 AI 短剧生成演示 (7.8MB)</summary>
+
+[`assets/showcase/ai_drama_demo.mp4`](assets/showcase/ai_drama_demo.mp4)
+
+*使用 Claude Code + liblib.tv API 自动生成的短剧片段*
+
+</details>
+
+---
+
+## 🎯 为什么选择 AI Drama Studio？
+
+| 问题 | AI Drama Studio 解决方案 |
+|------|--------------------------|
+| 单个聊天会话缺乏结构 | **15 个专业化 AI 代理**，各司其职 |
+| 不知道从哪里开始 | **引导式工作流**，从创意到成片 |
+| 剧本质量参差不齐 | **多轮质量检查**，确保专业水准 |
+| 角色风格不一致 | **统一美术设定**，角色卡管理 |
+| 生成进度不可控 | **实时进度追踪**，随时查看状态 |
+| 多项目管理混乱 | **标准化项目结构**，文件自动归档 |
+
+---
+
+## 🚀 核心特性
+
+### 🎬 完整工作流覆盖
 
 ```
-Tier 1 — 总监
-  creative-director    technical-director    producer
-
-Tier 2 — 部门负责人
-  script-writer        art-director          director
-  editor               sound-designer        production-manager
-
-Tier 3 — 专家
-  story-editor         character-designer    storyboard-artist
-  prompt-engineer      video-generator       colorist
-  vfx-artist           composer              qa-specialist
-  librarian
+创意构思 → 剧本创作 → 角色设计 → 分镜规划 
+    ↓
+资源准备 → 视频生成 → 后期制作 → 成片导出
 ```
 
-## 斜杠命令
+### 🤖 15 个专业 AI 代理
 
-在 Claude Code 中输入 `/` 访问所有 25 个技能：
+**总监层**
+- `creative-director` — 创意总监，把控整体方向
+- `technical-director` — 技术总监，处理技术问题
+- `producer` — 制作人，协调资源进度
 
-**项目初始化**
-`/start` `/help` `/project-setup` `/new-project`
+**执行层**
+- `script-writer` — 编剧，创作剧本对白
+- `art-director` — 美术指导，确定视觉风格
+- `director` — 导演，把控成片质量
+- `editor` — 剪辑师，视频后期合成
+- `sound-designer` — 音效师，音频配音处理
 
-**剧本创作**
-`/script` `/outline` `/character` `/dialogue` `/script-review`
+**专业层**
+- `character-designer` — 角色设计
+- `storyboard-artist` — 分镜师
+- `prompt-engineer` — 提示词工程师
+- `video-generator` — 视频生成
+- `qa-specialist` — 质量检查
 
-**前期制作**
-`/art-bible` `/character-design` `/storyboard` `/shot-list` `/prompt-plan`
+### ⚡ 25 个斜杠命令
 
-**制作**
-`/generate` `/batch-generate` `/generate-scene` `/progress` `/download`
+```bash
+# 项目管理
+/start              # 启动引导式工作流
+/new-project        # 创建新项目
+/project-status     # 查看项目状态
 
-**后期制作**
-`/edit` `/color-grade` `/sound-design` `/export` `/render`
+# 剧本创作
+/outline            # 创建故事大纲
+/script             # 撰写完整剧本
+/dialogue           # 对白优化
+/script-review      # 剧本评审
 
-**管理**
-`/project-status` `/asset-audit` `/consistency-check` `/review` `/retrospective`
+# 前期制作
+/character          # 角色设计
+/art-bible          # 美术风格指南
+/storyboard         # 分镜脚本
+/shot-list          # 镜头列表
 
-## 快速开始
+# 视频生成
+/generate           # 生成视频
+/batch-generate     # 批量生成
+/progress           # 查询进度
+/download           # 下载结果
+
+# 后期制作
+/edit               # 剪辑
+/color-grade        # 调色
+/sound-design       # 音效设计
+/export             # 导出成片
+```
+
+---
+
+## 🛠️ 技术栈
+
+| 组件 | 技术 |
+|------|------|
+| **AI 引擎** | Claude Code (Opus/Sonnet) |
+| **视频生成** | liblib.tv API |
+| **编程语言** | Python 3.8+ |
+| **版本控制** | Git + Hooks |
+| **平台支持** | Windows / macOS / Linux |
+
+---
+
+## 📦 安装使用
 
 ### 前置要求
 
 - [Git](https://git-scm.com/)
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (`npm install -g @anthropic-ai/claude-code`)
-- [liblib.tv 账号](https://www.liblib.tv/) 和 API 密钥
-- Python 3.8+ (用于 liblib skill 脚本)
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
+- [liblib.tv 账号](https://www.liblib.tv/)
 
-### 安装
+### 快速开始
 
-1. **克隆或使用模板**:
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/AI-Drama-Studio.git my-drama
-   cd my-drama
-   ```
+```bash
+# 1. 克隆项目
+git clone https://github.com/YOUR-USERNAME/AI-Drama-Studio.git my-drama
+cd my-drama
 
-2. **配置 liblib skill**:
-   ```bash
-   # 将 libtv-skill 链接到项目
-   ln -s ~/.claude/skills/libtv-skill .claude/skills/libtv-skill
-   ```
+# 2. 配置 liblib skill
+ln -s ~/.claude/skills/libtv-skill .claude/skills/libtv-skill
 
-3. **配置环境变量**:
-   ```bash
-   # 创建 .env 文件
-   echo "LIBTV_ACCESS_KEY=your_api_key_here" > .env
-   ```
+# 3. 配置 API 密钥
+echo "LIBTV_ACCESS_KEY=your_api_key_here" > .env
 
-4. **打开 Claude Code** 并开始会话:
-   ```bash
-   claude
-   ```
+# 4. 启动 Claude Code
+claude
 
-5. **运行 `/start`** — 系统会问你在哪里（没想法、有概念、有剧本、现有项目）并引导你到正确的工作流。
-
-## 项目结构
-
-```
-CLAUDE.md                           # 主配置
-.claude/
-  settings.json                     # 钩子、权限、安全规则
-  agents/                           # 15 个代理定义
-  skills/                           # 25 个斜杠命令
-  hooks/                            # 8 个钩子脚本
-  rules/                            # 6 个路径范围规则
-  docs/
-    workflow-catalog.yaml           # 工作流管道定义
-    templates/                      # 15 个文档模板
-scripts/                            # liblib 脚本链接
-scripts/
-  create_session.py                 # 创建会话
-  query_session.py                  # 查询进度
-  upload_file.py                    # 上传文件
-  download_results.py               # 下载结果
-  change_project.py                 # 切换项目
-projects/                           # 项目目录（gitignored）
-  {project-name}/
-    script/                         # 剧本
-    characters/                     # 角色设计
-    storyboard/                     # 分镜
-    assets/                         # 资源（参考图等）
-    output/                         # 生成的视频
-    metadata/                       # 元数据
-archive/                            # 项目归档
+# 5. 运行 /start 开始创作
+/start
 ```
 
-## 工作流程
+---
 
-### 标准短剧制作流程
+## 📂 项目结构
 
 ```
-1. 项目初始化
-   /new-project → 确定题材、风格、时长
-
-2. 剧本创作
-   /outline → 创建故事大纲
-   /script → 撰写完整剧本
-   /script-review → 剧本评审
-
-3. 角色设计
-   /character → 设计角色卡
-   /art-bible → 确定美术风格
-
-4. 分镜设计
-   /storyboard → 创建分镜脚本
-   /shot-list → 生成镜头列表
-
-5. 资源准备
-   /prompt-plan → 规划提示词
-   upload 参考图 → 上传角色/场景参考
-
-6. 视频生成
-   /generate → 生成视频
-   /progress → 查询进度
-   /download → 下载结果
-
-7. 后期制作
-   /edit → 剪辑
-   /color-grade → 调色
-   /sound-design → 音效/配音
-
-8. 导出
-   /export → 导出成片
+AI-Drama-Studio/
+├── CLAUDE.md              # 主配置文件
+├── assets/
+│   └── showcase/          # 成功案例展示
+├── .claude/
+│   ├── agents/           # 15 个 AI 代理
+│   ├── skills/           # 25 个斜杠命令
+│   ├── hooks/            # Git 钩子
+│   └── docs/             # 文档和模板
+├── scripts/              # liblib API 脚本
+├── projects/             # 项目目录 (gitignored)
+└── archive/              # 项目归档
 ```
 
-## 设计理念
+---
 
-本项目基于专业短剧制作实践：
+## 📊 成片质量保证
+
+| 检查点 | 负责代理 | 检查内容 |
+|--------|----------|----------|
+| 剧本创作 | script-writer + story-editor | 逻辑连贯 / 对白自然 |
+| 前期制作 | art-director + character-designer | 风格统一 / 角色一致 |
+| 视频生成 | director + qa-specialist | 清晰度 / 风格匹配 |
+| 后期制作 | editor + producer | 剪辑流畅 / 成片完整 |
+
+---
+
+## 🎨 设计理念
+
+基于专业短剧制作实践：
 
 - **三幕式结构** — 建立冲突、升级冲突、解决冲突
 - **英雄之旅** — 经典叙事框架
 - **角色弧光** — 角色成长与变化
-- **视觉叙事** — 用画面讲故事，不只靠对白
-- **质量第一** — 每个环节都有质量检查
-
-## 定制
-
-这是一个**模板**，不是固定框架。一切都是可定制的：
-
-- **添加/删除代理** — 删除不需要的代理文件，添加新代理
-- **编辑代理提示** — 调整代理行为，添加项目特定知识
-- **修改技能** — 调整工作流以匹配你的流程
-- **添加规则** — 创建新的路径范围规则
-- **调整钩子** — 调整验证严格度，添加新检查
-
-## 平台支持
-
-在 **Windows 10** 上使用 Git Bash 测试。所有钩子使用 POSIX 兼容模式，在 macOS 和 Linux 上无需修改即可工作。
-
-## 社区
-
-- **Discussions** — [GitHub Discussions](https://github.com/YOUR-USERNAME/AI-Drama-Studio/discussions) 提问、分享创意
-- **Issues** — [Bug 报告和功能请求](https://github.com/YOUR-USERNAME/AI-Drama-Studio/issues)
+- **视觉叙事** — 用画面讲故事
 
 ---
 
-## 许可证
+## 🤝 贡献指南
 
-MIT License. See [LICENSE](LICENSE) for details.
+欢迎贡献！请随时提交 Issue 或 Pull Request。
+
+1. Fork 本项目
+2. 创建特性分支 (`git checkout -b feature/AmazingFeature`)
+3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
+4. 推送到分支 (`git push origin feature/AmazingFeature`)
+5. 开启 Pull Request
+
+---
+
+## 📄 开源协议
+
+MIT License - 详见 [LICENSE](LICENSE) 文件
+
+---
+
+## 🌟 致谢
+
+感谢以下项目：
+
+- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - AI 开发环境
+- [liblib.tv](https://www.liblib.tv/) - AI 视频生成平台
+
+---
+
+<div align="center">
+
+**如果这个项目对你有帮助，请给一个 ⭐Star⭐ 支持！**
+
+Made with ❤️ by AI Drama Studio
+
+</div>
